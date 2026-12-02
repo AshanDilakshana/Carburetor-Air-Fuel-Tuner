@@ -3,4 +3,3 @@
 *.hex
 build/
 node_modules
-config.bat
